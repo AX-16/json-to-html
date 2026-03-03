@@ -10,10 +10,10 @@ The program is organized into 3 main classes.
 1. **HtmlNode**
 
 Represents a single HTML element and contains:
-- **TagName:** The HTML element tag name (ex: *body*, *head*, *div*, *p*) 
-- **Attributes:** a dictionary of HTML attributes (ex: *name="author"*)
-- **Content:** optional text contents (ex: *{p} content in p {/p}*)
-- **ChildNodes:** a list of nested child nodes (ex: any nested elements, like elements under {div})
+- **TagName:** The HTML element tag name (ex: *body*, *head*, *div*, *p*),
+- **Attributes:** a dictionary of HTML attributes (ex: *name="author"*),
+- **Content:** optional text contents (ex: *{p} content in p {/p}*),
+- **ChildNodes:** a list of nested child nodes (ex: any nested elements, like elements under {div}).
 
 All HTML elements in the document are represented using **HtmlNode**. 
 
@@ -22,8 +22,7 @@ All HTML elements in the document are represented using **HtmlNode**.
 Converts a JSON tree into a tree of **HtmlNode** objects.
 
 - **BuildNodeTree():** starts the process and creates the root {html} node.
-- **BuildHead():** creates the {head} node and it's children (non recursive, since the head is usually shallow)
-- **BuildNode(string nodeName, JToken token):** a recursive function that traverses the JSON tree and converts it into **HtmlNode** objects, building the {body} structure
+- **BuildNode(string nodeName, JToken token):** a recursive function that traverses the JSON tree and converts it into **HtmlNode** objects, building the {head} and {body} structure respectively.
 
 The end result is a complete HTML tree that is identical in structure to the JSON tree.
 
@@ -37,7 +36,7 @@ Handles reading the JSON file, calling *DocumentBuilder* to generate the HtmlNod
 The output HTML file will have the same base name as the JSON file, and will be written into the folder specified with HtmlLink.
 
 ## Running the Program
-In the main function you will find two variables, a *jsonLink* and a *outputLink*. Here you specify the folder in which the JSON file is stored in, and the output folder in which the HTML file should be written in.
+In the main function of Program.cs, you will find two variables, a *jsonLink* and a *outputLink*. Here, you specify the folder in which the JSON file is stored in, and the output folder in which the HTML file should be written in.
 ```csharp
 string jsonLink = "path/to/input.json";
 string outputLink = "path/to/output/folder";
@@ -48,3 +47,4 @@ HtmlSerializer serializer = new HtmlSerializer(jsonLink);
 serializer.SerializeToHtml(outputLink);
 ```
 The HTML file will be written in the specified folder.
+The provided code features 4 example JSON files as well.
