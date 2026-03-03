@@ -1,0 +1,30 @@
+{
+	"doctype": "html",
+	"language": "en",
+	"head": {
+		"title": "Table Example",
+		"link": [
+			{
+				"href": "table-style.css",
+				"rel": "stylesheet"
+			}
+		]
+	},
+	"body": {
+		"h1": "Employee Directory",
+		"table": {
+			"attributes": {"border": "1", "style": "width: 50%; text-align: left;"},
+			"thead": {
+				"tr": {
+					"th": ["Name", "Position", "Email"]
+				}
+			},
+			"tbody": {
+				"tr": [
+					{"td": ["Alice Smith", "Manager", "alice@example.com"]},
+					{"td": ["Bob Johnson", "Developer", "bob@example.com"]}
+				]
+			}
+		}
+	}
+}

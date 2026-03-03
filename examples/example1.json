@@ -1,0 +1,18 @@
+{
+	"doctype": "html",
+	"language": "en",
+	"head": {
+		"title": "Simple Page"
+	},
+	"body": {
+		"h1": "Welcome to My Simple Page",
+		"p": "This is a basic HTML page generated from JSON.",
+		"a": {
+			"attributes": {
+				"href": "https://example.com",
+				"target": "_blank"
+			},
+			"text": "Visit Example"
+		}
+	}
+}

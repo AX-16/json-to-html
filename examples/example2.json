@@ -1,0 +1,25 @@
+{
+	"doctype": "html",
+	"language": "en",
+	"head": {
+		"title": "Nested Page Example"
+	},
+	"body": {
+		"h1": "Nested Elements Demo",
+		"section": {
+			"attributes": {"id": "intro"},
+			"h2": "Introduction",
+			"p": "This section introduces nested content."
+		},
+		"section_2": {
+			"attributes": {"id": "features"},
+			"h2": "Features",
+			"ul": {
+				"li": ["Easy JSON to HTML", "Supports nesting", "Flexible styling"]
+			}
+		},
+		"footer": {
+			"p": "Footer content goes here."
+		}
+	}
+}
